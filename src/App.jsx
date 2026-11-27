@@ -5,7 +5,6 @@ function App() {
   const [activeTab, setActiveTab] = useState('home')
   const [episodes, setEpisodes] = useState([])
   const [loading, setLoading] = useState(true)
-  const [error, setError] = useState(null)
   
   // Real artwork from the feed
   const [artwork, setArtwork] = useState('https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40151834/40151834-1704062369470-12b37e40bbfe4.jpg')
@@ -14,27 +13,28 @@ function App() {
   const REDDIT_URL = 'https://www.reddit.com/r/TurnBasedBestiesPod/'
   const LINKTREE_URL = 'https://linktr.ee/turnbasedbesties'
   const CANVA_URL = 'https://turnbasedbesties.my.canva.site/'
-  const RSS_URL = 'https://anchor.fm/s/efeb6ca8/podcast/rss'
 
   useEffect(() => {
     const fetchFeed = async () => {
       setLoading(true)
-      setError(null)
       try {
-        // Using rss2json which handles CORS for us
-        const response = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(RSS_URL)}&t=${Date.now()}`)
+        // Static feed JSON synced daily via GitHub Actions (zero CORS/rate-limit dependency)
+        const response = await fetch(`${import.meta.env.BASE_URL}episodes.json`)
+        if (!response.ok) {
+          throw new Error(`Feed HTTP ${response.status}`)
+        }
         const data = await response.json()
-        
-        if (data.status === 'ok' && data.items && data.items.length > 0) {
+
+        if (data.items && data.items.length > 0) {
           setEpisodes(data.items.slice(0, 10))
-          if (data.feed && data.feed.image) {
-            setArtwork(data.feed.image)
+          if (data.artwork) {
+            setArtwork(data.artwork)
           }
         } else {
           throw new Error("No items found")
         }
       } catch (err) {
-        console.error("Error fetching RSS feed:", err)
+        console.error("Error loading static episodes feed:", err)
         // Static fallback so the board is NEVER empty
         setEpisodes([
           {
@@ -255,10 +255,10 @@ function App() {
 
       <footer className="footer">
         <div className="social-links-footer">
-          <a href="https://instagram.com/turnbasedbesties" target="_blank">Instagram</a>
-          <a href={CHANNEL_URL} target="_blank">YouTube</a>
-          <a href={REDDIT_URL} target="_blank">Reddit</a>
-          <a href={CANVA_URL} target="_blank">Official Page</a>
+          <a href={LINKTREE_URL} target="_blank" rel="noopener noreferrer">Linktree</a>
+          <a href={CHANNEL_URL} target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href={REDDIT_URL} target="_blank" rel="noopener noreferrer">Reddit</a>
+          <a href={CANVA_URL} target="_blank" rel="noopener noreferrer">Official Page</a>
         </div>
         <p>&copy; {new Date().getFullYear()} Turn-Based Besties Podcast</p>
       </footer>
