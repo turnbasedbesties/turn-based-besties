@@ -93,5 +93,12 @@ describe('Turn-Based Besties — Feed Artifact & App UI Contracts', () => {
     for (const tag of blankMatches) {
       assert.match(tag, /rel="noopener noreferrer"/, `Missing noopener noreferrer in ${tag}`);
     }
+
+    // Episode search/filter controls & Subscribe Everywhere bar
+    assert.match(appSrc, /Subscribe Everywhere/);
+    assert.match(appSrc, /Pocket Casts/);
+    assert.match(appSrc, /Direct RSS/);
+    assert.match(appSrc, /episode-search-input/);
+    assert.match(appSrc, /QUICK_FILTERS/);
   });
 });
