@@ -1,8 +1,14 @@
 {
-  "updatedAt": "2026-12-11T04:51:12.517Z",
+  "updatedAt": "2026-12-12T04:37:26.616Z",
   "source": "https://anchor.fm/s/efeb6ca8/podcast/rss",
   "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40151834/40151834-1769679390576-e69b2c8f5a46c.jpg",
   "items": [
+    {
+      "title": "Episode 66: Most Anticipated Games of 2027",
+      "pubDate": "2026-12-11T19:44:54.000Z",
+      "description": "The boys are EXCITED for 2027! Are you?!",
+      "link": "https://podcasters.spotify.com/pod/show/turnbasedbesties/episodes/Episode-66-Most-Anticipated-Games-of-2027-e3u24ej"
+    },
     {
       "title": "Episode 65: Final Fantasy Resonance Convince Me to Play",
       "pubDate": "2026-11-27T16:00:00.000Z",
@@ -68,12 +74,6 @@
       "pubDate": "2026-06-12T15:00:00.000Z",
       "description": "Today, Sam tries to convince you all to play MHS 3! Also, DJ is filming on location for this episode and forgot to bring his podcast equipment, so he sometimes sounds like he is under water - fun!",
       "link": "https://podcasters.spotify.com/pod/show/turnbasedbesties/episodes/Episode-55-Convince-me-to-play-Monster-Hunter-Stories-3-Twisted-Reflection-e3kfmeb"
-    },
-    {
-      "title": "BONUS Episode 54: New Games?!",
-      "pubDate": "2026-06-09T17:12:40.000Z",
-      "description": "We just couldn't wait, so we had to make an episode about some of the amazing new games announced at the Playstation State of Play, the Xbox Game Showcase, the Summer Games Fest, and Nintendo Direct!",
-      "link": "https://podcasters.spotify.com/pod/show/turnbasedbesties/episodes/BONUS-Episode-54-New-Games-e3kid04"
     }
   ]
 }
