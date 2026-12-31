@@ -1,8 +1,14 @@
 {
-  "updatedAt": "2026-12-30T23:13:33.306Z",
+  "updatedAt": "2026-12-31T19:07:59.273Z",
   "source": "https://anchor.fm/s/efeb6ca8/podcast/rss",
   "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40151834/40151834-1769679390576-e69b2c8f5a46c.jpg",
   "items": [
+    {
+      "title": "Episode 67: TOP GAMES 2026 ",
+      "pubDate": "2026-12-31T16:00:01.000Z",
+      "description": "Surprise! We're releasing one final episode on the last day of the year: Our TOP games of 2026! Ring in the New Year with your favorite middle aged gamers :)",
+      "link": "https://podcasters.spotify.com/pod/show/turnbasedbesties/episodes/Episode-67-TOP-GAMES-2026-e3vfumk"
+    },
     {
       "title": "Episode 66: Most Anticipated Games of 2027",
       "pubDate": "2026-12-11T19:44:54.000Z",
@@ -68,12 +74,6 @@
       "pubDate": "2026-07-10T15:00:00.000Z",
       "description": "Today on a SUPER special episode, Sam and DJ get to interview the fabulous composer and producer of Something Classic Games hit RPG Quartet, the one and only: Tyler Mire!",
       "link": "https://podcasters.spotify.com/pod/show/turnbasedbesties/episodes/Episode-56-Interview-with-Tyler-Mire-from-Quartet-e3lq3sp"
-    },
-    {
-      "title": "Episode 55: Convince me to play Monster Hunter Stories 3: Twisted Reflection",
-      "pubDate": "2026-06-12T15:00:00.000Z",
-      "description": "Today, Sam tries to convince you all to play MHS 3! Also, DJ is filming on location for this episode and forgot to bring his podcast equipment, so he sometimes sounds like he is under water - fun!",
-      "link": "https://podcasters.spotify.com/pod/show/turnbasedbesties/episodes/Episode-55-Convince-me-to-play-Monster-Hunter-Stories-3-Twisted-Reflection-e3kfmeb"
     }
   ]
 }
